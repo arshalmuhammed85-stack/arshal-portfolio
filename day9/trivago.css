@@ -1,0 +1,179 @@
+.container{
+
+    display: flex;
+    justify-content: center;
+}
+.maindiv{
+    display: inline-block;
+    justify-content: center;
+    width: 662px;
+}
+
+
+
+.one1{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 30px 20px;
+    
+}
+.box{
+    display: flex;
+    border-radius: 20px;
+    border: 2px solid black;
+    box-shadow: .1px .1px 10px;
+    gap: 20px;
+    justify-content: space-evenly;
+}
+input[name="srh"]{
+    padding: 10px;
+    border: 2px solid blue;
+    border-radius: 10px;
+    
+    
+    
+}
+.date{
+    padding: 10px;
+    border: none;
+    background-color:white;
+    
+
+
+}
+.room{
+    padding: 10px;
+    border: none;
+    background-color:white;
+
+}
+.search{
+    font-size: 15px;
+    color: aliceblue;
+    
+    background-color: rgb(10, 62, 218);
+    border-radius: 5px;
+    padding-top: 5px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    display: flex;
+    margin-top: 5px;
+    margin-right: 5px;
+}
+.date:hover{
+    background-color: gray;
+}
+
+
+.room:hover{
+    background-color: gray;
+}
+.search:hover{
+    background-color: gray;
+
+}
+
+.two:hover{
+    background-color: gray;
+}
+
+
+
+.ptre{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 5px;
+    
+
+    
+}
+
+
+ 
+
+.deal1{
+    color: white;
+    background-color: blue;
+    border-radius: 5px;
+    padding: 10px 85px;
+    text-align: center;
+}
+
+.images{
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    gap: 20px;
+    padding: 30px;
+    overflow: scroll;
+   
+}
+
+.image1{
+    border-radius: 50px;
+    box-shadow: 10px;
+    width: fit-content;
+                
+}
+.image1 .animation{
+    transition: transform 0.8s;
+}
+
+
+.images.deal1{
+    display: flex;
+    justify-content: center;
+}
+.para2{
+    background-color: green;
+    border-radius: 5px;
+}
+.overflow{
+    overflow: hidden;
+}
+
+
+
+.animation:hover{
+    transform: scale(1.1);
+}
+
+
+
+
+
+@keyframes grow{
+    100%{transform: scale(1.2,1.2);}
+}
+
+
+.seemore{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+
+
+.red{
+    background-color: red;
+    border-radius: 5px;
+    text-align: center;
+    height: 20px;
+    color: aliceblue;
+}
+
+

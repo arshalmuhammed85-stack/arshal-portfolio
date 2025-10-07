@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    function isPalindrome(num) {
+  let str = num.toString();
+  let reversed = str.split('').reverse().join('');
+  return str === reversed;
+}
+
+
+document.write(isPalindrome(121));  
+document.write("<br>") 
+document.write(isPalindrome(123));   
+
+
+
+
+
+
+    </script>
+    
+</body>
+</html>

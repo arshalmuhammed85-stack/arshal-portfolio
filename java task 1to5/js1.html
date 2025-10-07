@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day</title>
+</head>
+<body style="text-align: center; font-family: sans-serif; margin-top: 80px;">
+
+    <h1>Check the Day of the Week</h1>
+    <p><h4>Click the button and enter a number from  ( 1 to 7 )</h4></p>
+
+    <button onclick="checkDay()">Check Number</button>
+
+    <h3 id="result"></h3>
+
+    <script>
+    function checkDay() {
+      let userInput = prompt("Please enter a number between 1 and 7:");
+
+      let dayNumber = parseInt(userInput);
+
+      let resultElement = document.getElementById("result");
+
+      if (isNaN(dayNumber) || dayNumber < 1 || dayNumber > 7) {
+        resultElement.innerHTML = "Invalid input. Please enter a number between 1 and 7.";
+        resultElement.style.color = "red";
+      } else {
+        resultElement.style.color="green";
+        
+        
+        if (dayNumber === 1) {
+          resultElement.innerHTML = "Sunday";
+        } else if (dayNumber === 2) {
+          resultElement.innerHTML = "Monday";
+        }   else if (dayNumber === 3) {
+          resultElement.innerHTML = "Tuesday";
+        }   else if (dayNumber === 4) {
+          resultElement.innerHTML = "wednesday";
+        }   else if (dayNumber === 5) {
+          resultElement.innerHTML = "Thursday";
+        }   else if (dayNumber === 6) {
+          resultElement.innerHTML = "Friday";
+        } else if (dayNumber === 7)
+          resultElement.innerHTML = "Saturday";
+        
+        }
+      }
+    
+    </script>
+
+</body>
+</html>

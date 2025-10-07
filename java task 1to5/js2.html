@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>calculation</title>
+  <link rel="stylesheet" href="second.js">
+  
+</head>
+<body style="text-align: center; margin-top: 80px;"></body>
+
+  
+
+  <script>
+    
+    let number1=parseFloat(prompt("enter first number;"));
+    let number2=parseFloat(prompt("enter second  number;"));
+    let oparator=prompt("enter oparator(+,_,*,/):");
+
+    switch(oparator){
+      
+      case"+":
+      document.write ("result: " +(number1 + number2));
+      break;
+
+      case"-":
+      document.write("result:" +(number1 - number2));
+      break;
+
+      case"*":
+      document.write("result:" +(number1 * number2));
+      break;
+
+      case"/":
+      if(number2 !==0){
+      document.write("result:" +(number1 / number2));
+      } 
+      else{
+        document.write("cannot divide by zero");
+      }
+      break;
+
+      default:
+        document.write9("invalid operator")
+
+      
+      
+
+    
+    }
+
+    
+    
+  </script>
+  
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+    
+    let words = str.toLowerCase().split();
+    let one = {};
+    for (let word of words) {
+    one[word] = (one[word] || 0) + 1;
+  }
+     return one;
+    document.write(wordFrequency("apple banana apple"));
+
+    </script>
+</body>
+</html>
